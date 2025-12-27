@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Spotless Cleaning Services - Professional Auto Detailing",
+  "description": "Premium car detailing services available all over the USA. Specializing in Sedan, SUV, and Pickup Truck restoration with AI-powered consulting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
